@@ -7,14 +7,14 @@ const team: TeamMember[] = [
     name: "林世和",
     role: "CEO / Biomedical Materials",
     credentials: "14 Int. Journals, ROC Patents, Future Tech Award Winner. 5+ Years Collab with NTU Hospital Neurology.",
-    imageUrl: "https://picsum.photos/id/65/300/300"
+    imageUrl: "https://i.postimg.cc/02YGKKWN/tu-pian2.jpg"
   },
   {
     id: 2,
     name: "陳庠聿",
     role: "CMO / Mechanical Eng.",
     credentials: "Product feasibility, hardware design, & strategy optimization. Integrates resources for market testing.",
-    imageUrl: "https://picsum.photos/id/1005/300/300"
+    imageUrl: "https://i.postimg.cc/269hm4SJ/lu.jpg"
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ const team: TeamMember[] = [
     name: "林位青",
     role: "CTO / Software Dev",
     credentials: "Expert in UI/UX & Web Eng. Leverages GenAI tools for design and UX research flows.",
-    imageUrl: "https://picsum.photos/id/334/300/300"
+    imageUrl: "https://i.postimg.cc/7YF1fMnD/lin-wei.jpg"
   },
   {
     id: 5,
@@ -62,12 +62,12 @@ export const Team: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
           {team.map((member) => (
             <div key={member.id} className="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-sm border border-silver-100 hover:shadow-md transition-shadow">
-              <div className="relative w-32 h-32 mb-6 group">
+              <div className="relative w-32 h-32 mb-6 group mx-auto">
                 <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-silver-300 to-white opacity-20 group-hover:scale-105 transition-transform duration-500"></div>
                 <img 
                   src={member.imageUrl} 
                   alt={member.name}
-                  className="w-full h-full object-cover rounded-full grayscale hover:grayscale-0 transition-all duration-500 border-2 border-white shadow-lg"
+                  className="w-full h-full object-cover object-center rounded-full transition-all duration-500 border-2 border-white shadow-lg"
                 />
               </div>
               <h3 className="text-lg font-semibold text-silver-900 mb-1">{member.name}</h3>
